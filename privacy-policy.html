@@ -18,16 +18,18 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Gravis: Brick Breaker &middot; Developer: Yasselassie &middot; Effective date: November 26, 2026</p>
+<p class="meta">Gravis: Brick Breaker &middot; Developer: Yasselassie &middot; Effective date: December 2, 2026</p>
 
 <p>This policy explains what information the game <strong>Gravis: Brick Breaker</strong> for Android and iPhone ("the app", "we")
-handles, why, and the choices you have. The short version: we do not run any servers, we do not ask for your name,
-email or any account, and your game progress stays on your device. The app shows ads and offers optional in-app
+handles, why, and the choices you have. The short version: we do not ask for your name, email or any account, and your game progress stays on
+your device. The only thing the app sends us is an anonymous count of spheres destroyed, for the worldwide counter on
+the main menu (section 5). The app shows ads and offers optional in-app
 purchases through Google and Apple services, which process some data as described below.</p>
 
 <h2>1. Information stored on your device</h2>
 <p>The app saves your game progress locally on your device: best score, gameplay statistics (for example games played
-and spheres destroyed), unlocked and equipped cosmetics, and settings. This data is not sent to us. It may be included
+and spheres destroyed), unlocked and equipped cosmetics, and settings. Apart from the sphere count described in
+section 5, this data is not sent to us. It may be included
 in your device's backup if you have backups enabled (Android backup in your Google account, or iCloud / computer backup
 on iPhone). Uninstalling the app or clearing its data deletes it.</p>
 
@@ -69,32 +71,48 @@ can appear on its leaderboard and in your Game Center profile, together with you
 by Apple under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. You can manage Game Center in
 Settings &rarr; Game Center.</p>
 
-<h2>5. What we do not do</h2>
+<h2>5. Worldwide sphere counter</h2>
+<p>The main menu shows how many spheres all players have destroyed together. To build that number, the app sends our
+counter server, which runs on Cloudflare, only these four things: a random identifier that the app creates on your
+device, the total number of spheres you have destroyed, the platform (Android or iPhone) and the app version. It sends
+them at the end of a game, when you leave the app and every few minutes during long games, and it fetches the
+worldwide total while the main menu is open.</p>
+<p>The random identifier only lets the server count each device once. It is not your advertising ID, not linked to
+your Google Play Games or Apple Game Center identity, and not linked to any other information about you, so we cannot
+tell who an entry belongs to. Clearing the app's data or reinstalling it creates a new identifier.</p>
+<p>Like any internet request, it reveals your IP address to the server and to Cloudflare. We use it only for a
+short-term limit against abuse, in memory, and never store it. Cloudflare processes it under the
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>. The counter is part of how the game
+works and is not used for advertising, analytics or tracking.</p>
+
+<h2>6. What we do not do</h2>
 <ul>
   <li>We do not require an account or collect your name, email address, contacts, photos or precise location.</li>
   <li>We do not sell your personal information.</li>
-  <li>We do not operate our own servers or analytics; data processing happens in the Google and Apple services listed above.</li>
+  <li>We do not run analytics or tracking of our own. Our only server is the sphere counter in section 5; everything else happens in the Google and Apple services listed above.</li>
 </ul>
 
-<h2>6. Children</h2>
+<h2>7. Children</h2>
 <p>The app is not directed at children under 13, and we do not knowingly collect personal information from children
 under 13. If you believe a child has provided personal information through the app, contact us and we will help
 resolve it.</p>
 
-<h2>7. Data retention and deletion</h2>
+<h2>8. Data retention and deletion</h2>
 <p>Game progress stays on your device until you clear the app's data or uninstall it. Data collected by Google for
 advertising, purchases or Play Games is retained and deleted according to Google's policies; you can manage it at
 <a href="https://myaccount.google.com/">myaccount.google.com</a>. Data handled by Apple for App Store purchases and Game
-Center follows Apple's policies; you can manage it at <a href="https://privacy.apple.com/">privacy.apple.com</a>.</p>
+Center follows Apple's policies; you can manage it at <a href="https://privacy.apple.com/">privacy.apple.com</a>.
+The sphere counter keeps each random identifier with its sphere total for as long as the counter exists; because it
+cannot be linked to you, there is nothing that identifies you to delete.</p>
 
-<h2>8. Security</h2>
-<p>The Google and Apple services used by the app transmit data over encrypted connections (HTTPS/TLS).</p>
+<h2>9. Security</h2>
+<p>The Google and Apple services used by the app, and our sphere counter, transmit data over encrypted connections (HTTPS/TLS).</p>
 
-<h2>9. Changes to this policy</h2>
+<h2>10. Changes to this policy</h2>
 <p>We may update this policy when the app changes. The effective date at the top shows the latest version. Significant
 changes will be reflected in the app's store listing.</p>
 
-<h2>10. Contact</h2>
+<h2>11. Contact</h2>
 <p>Questions or requests about this policy: <a href="mailto:yasselassiedev@gmail.com">yasselassiedev@gmail.com</a></p>
 </main>
 </body>
